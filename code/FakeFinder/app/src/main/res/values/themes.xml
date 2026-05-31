@@ -1,0 +1,9 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.FakeFinder" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="android:statusBarColor">@color/appColor</item>
+        <item name="android:navigationBarColor">@color/appColor</item>
+    </style>
+
+    <style name="Theme.FakeFinder" parent="Base.Theme.FakeFinder" />
+</resources>

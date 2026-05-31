@@ -1,0 +1,31 @@
+<resources>
+    <string name="app_name">FakeFinder</string>
+    <string name="action_settings">Settings</string>
+
+    <!-- String for activity_main.xml -->
+    <string name="next">Next</string>
+    <string name="create">New Account</string>
+    <string name="previous">Previous</string>
+    <string name="login">Login</string>
+    <string name="password">Password</string>
+    <string name="usernameSugg">Insert your username</string>
+
+    <!-- String for activity_new_account.xml -->
+    <string name="creation_account">Create Account</string>
+    <string name="parameters_identity">Nome e Cognome</string>
+    <string name="born_date">Data di Nascita (GG/MM/AA)</string>
+    <string name="newEmail">Indirizzo Email</string>
+    <string name="newPasswd">Scegli una Password</string>
+    <string name="hintPasswd">Suggerimento: usa almeno 8 caratteri, includendo un numero e un carattere speciale (!@#$).</string>
+    <string name="checkGDPR">Dichiaro di aver letto l\'informativa e acconsento al trattamento dei dati personali (Regolamento GDPR).</string>
+    <string name="Register">Registrati</string>
+
+    <!-- Other Strings -->
+    <string name="btnLoad">Load</string>
+    <string name="btnCheck">Check</string>
+    <string name="btnLogout">🚪 Logout</string>
+    <string name="noImage">Nessuna immagine\nselezionata</string>
+
+    <string name="analysis">Analisi in corso...</string>
+
+</resources>

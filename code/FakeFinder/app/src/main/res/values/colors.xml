@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="appColor">#2E0572</color>
+
+    <color name="colorHint">#B3FFFFFF</color>
+    <color name="noImageColor">#64B5F6</color>
+    <color name="sidebarTransp">#CC000000</color>
+    <color name="logoutColor">#FF5252</color>
+</resources>
