@@ -5,7 +5,7 @@
 ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
 ![ONNX](https://img.shields.io/badge/ONNX-005CED?style=for-the-badge&logo=onnx&logoColor=white)
 
-FakeFinder è un'applicazione Android nativa progettata per rilevare immagini generate dall'Intelligenza Artificiale (come le reti GAN).
+FakeFinder è un'applicazione Android progettata per rilevare immagini generate dall'Intelligenza Artificiale (come le reti GAN).
 L'obiettivo del progetto è portare strumenti di analisi forense, tipicamente accessibili solo in ambienti desktop, direttamente sui dispositivi mobile.
 
 Il sistema garantisce la totale privacy dell'utente eseguendo inferenze di Machine Learning e pesanti calcoli matematici interamente in locale (on-device), senza alcuna necessità di connessione internet.
